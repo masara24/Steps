@@ -58,3 +58,10 @@ url_base = "http://www.ultimate.com/phil/python/"
 pip install .
 ```
 
+## Steps to trade
+
+1. fee
+2. draw
+3. porto
+4. 
+
